@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:39:17.984656+00:00",
+  "generated_at": "2026-12-03T11:10:35.123366+00:00",
   "count": 999,
   "activities": [
     {
@@ -22,7 +22,7 @@
       "max_speed_ms": 4.115,
       "avg_hr": 165,
       "max_hr": 192,
-      "resting_hr": 49,
+      "resting_hr": 48,
       "lthr": 189,
       "hr_zone_times": [
         202,
@@ -36,7 +36,7 @@
       "training_load": 81,
       "atl": 79.2,
       "ctl": 65.8,
-      "trimp": 137.8,
+      "trimp": 138.5,
       "intensity": 83.9,
       "rpe": null,
       "feel": null,
