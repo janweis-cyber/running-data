@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:53:26.839209+00:00",
+  "generated_at": "2026-12-18T19:37:03.820597+00:00",
   "count": 1025,
   "activities": [
     {
@@ -22,7 +22,7 @@
       "max_speed_ms": 0.0,
       "avg_hr": 104,
       "max_hr": 152,
-      "resting_hr": 51,
+      "resting_hr": 49,
       "lthr": 175,
       "hr_zone_times": [
         3934,
@@ -36,7 +36,7 @@
       "training_load": 21,
       "atl": 88.2,
       "ctl": 69.9,
-      "trimp": 32.3,
+      "trimp": 33.6,
       "intensity": 43.7,
       "rpe": null,
       "feel": null,
@@ -79,7 +79,7 @@
       "max_speed_ms": 3.759,
       "avg_hr": 144,
       "max_hr": 156,
-      "resting_hr": 51,
+      "resting_hr": 49,
       "lthr": 189,
       "hr_zone_times": [
         589,
@@ -93,7 +93,7 @@
       "training_load": 80,
       "atl": 88.2,
       "ctl": 69.9,
-      "trimp": 95.5,
+      "trimp": 97.3,
       "intensity": 79.6,
       "rpe": null,
       "feel": null,
