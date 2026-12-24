@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:32:35.577540+00:00",
+  "generated_at": "2026-12-24T01:17:55.434701+00:00",
   "activities": [
     {
       "id": "i226744737",
@@ -10376,13 +10376,7 @@
       ],
       "weight_kg": 66.9,
       "garmin_elevation_gain_m": null,
-      "weather": {
-        "temperature_c": 4.6,
-        "feels_like_c": 1.9,
-        "humidity_pct": 93,
-        "wind_kph": 8.6,
-        "precipitation_mm": 0.0
-      },
+      "weather": null,
       "icu_groups": [
         {
           "start_index": 0,
@@ -13308,7 +13302,13 @@
       ],
       "weight_kg": 66.9,
       "garmin_elevation_gain_m": null,
-      "weather": null,
+      "weather": {
+        "temperature_c": -0.1,
+        "feels_like_c": -5.1,
+        "humidity_pct": 87,
+        "wind_kph": 17.6,
+        "precipitation_mm": 0.1
+      },
       "icu_groups": [
         {
           "start_index": 0,
@@ -13538,7 +13538,13 @@
       ],
       "weight_kg": 66.9,
       "garmin_elevation_gain_m": null,
-      "weather": null,
+      "weather": {
+        "temperature_c": -0.6,
+        "feels_like_c": -5.3,
+        "humidity_pct": 82,
+        "wind_kph": 14.4,
+        "precipitation_mm": 0.0
+      },
       "icu_groups": [
         {
           "start_index": 0,
@@ -15051,7 +15057,13 @@
       ],
       "weight_kg": 66.9,
       "garmin_elevation_gain_m": null,
-      "weather": null,
+      "weather": {
+        "temperature_c": -0.7,
+        "feels_like_c": -5.1,
+        "humidity_pct": 88,
+        "wind_kph": 13.7,
+        "precipitation_mm": 0.0
+      },
       "icu_groups": [
         {
           "start_index": 0,
@@ -22102,7 +22114,13 @@
       ],
       "weight_kg": 66.9,
       "garmin_elevation_gain_m": null,
-      "weather": null,
+      "weather": {
+        "temperature_c": 0.9,
+        "feels_like_c": -2.5,
+        "humidity_pct": 96,
+        "wind_kph": 8.6,
+        "precipitation_mm": 1.2
+      },
       "icu_groups": [
         {
           "start_index": 0,
